@@ -191,17 +191,31 @@
             cursor: pointer;
         }
 
+        #clearLocalBtn {
+            background: transparent;
+            border: 1px solid #dadce0;
+            color: #5f6368;
+            font-size: 0.9em;
+            font-weight: normal;
+            padding: 2px 16px;
+            margin-top: 0px;
+            margin-bottom: 5px;
+            width: auto;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+
         #exportLocalBtn.has-data {
             color: #1a73e8;
             border-color: #1a73e8;
             font-weight: bold;
         }
 
-#clearLocalBtn.has-data {
-    color: #ea4335;
-    border-color: #ea4335;
-    font-weight: bold;
-}
+        #clearLocalBtn.has-data {
+            color: #1a73e8;
+            border-color: #1a73e8;
+            font-weight: bold;
+        }
 
         input {
             width: 100%;
@@ -290,7 +304,7 @@
             <button id="exportLocalBtn" class="storage-btn" type="button" title="Eksportuj lokalne wpisy do ODS">
                 localStorage: <span id="row-count">0</span>
             </button>
-            <button id="exportLocalBtn" class="storage-btn" type="button" title="Wyczyść pamięć przeglądarki">
+            <button id="clearLocalBtn" class="storage-btn" type="button" title="Wyczyść pamięć przeglądarki">
                 clear
             </button>
         </div>
